@@ -123,6 +123,9 @@ header h1 {
     border-bottom: brown solid 2.5px;
   }
 }
+details p {
+  margin-top: 20px;
+}
 
 
 /* PENGALAMAN LOKAL */
